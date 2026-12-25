@@ -5,7 +5,7 @@
 
 'use strict';
 
-const CACHE_NAME = 'hesabyar-v30.0';
+const CACHE_NAME = 'hesabyar-v34.0';
 const CACHE_PREFIX = 'hesabyar-';
 const APP_SHELL = './index.html';
 
